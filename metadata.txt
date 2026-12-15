@@ -1,0 +1,48 @@
+# Metadata of the Mapeador de Corretivos plugin for QGIS.
+# Keep this file inside the plugin folder (mapeadorcorretivos2/).
+# Do not use the percent sign in any value: it breaks the parser.
+
+[general]
+name=Mapeador de Corretivos
+qgisMinimumVersion=3.40
+qgisMaximumVersion=3.99
+description=Soil fertility maps from soil analysis: IDW and kriging interpolation, classification by Brazilian guidelines, and lime, gypsum and NPK rates.
+version=1.0.0
+author=João Frederico Martineli Dalmaso
+email=jfreddalmaso@gmail.com
+
+about=Mapeador de Corretivos takes georeferenced soil analysis data to classified soil fertility maps and input rate maps, all inside QGIS.
+    MAIN FEATURES:
+    1) Interpolation by inverse distance weighting (IDW) and ordinary kriging, clipped by the field boundary.
+    2) Automatic semivariogram fitting, with the model and the IDW power chosen by leave-one-out cross-validation.
+    3) Classification of the interpolated maps according to Boletim 100 (IAC, Brazil, 2022) for soybean, maize, coffee and sugarcane, with no need to type the class limits by hand.
+    4) Potential acidity (H+Al) calculated from CEC and the sum of bases.
+    5) Batch calculation of lime, gypsum and NPK rates for each sampling point. Results are saved to a copy of the layer and the original data is not changed.
+    6) PDF reports with the classified map and the area of each class.
+    HOW TO USE:
+    Load a point layer with the soil analysis and a polygon layer with the field boundary, both in a projected coordinate system in metres (for example, SIRGAS 2000 / UTM). Choose the attribute, interpolate, then classify the raster or calculate the rates.
+    RESTRICTIONS:
+    The recommendations follow guidelines for the state of São Paulo, Brazil. Check whether they suit your region, and whether the laboratory method and the units match the guideline. The results support, and do not replace, the recommendation of a qualified agronomist. The NPK rates and the Boletim Cerrado option have not been independently validated yet. The interface is in Portuguese.
+    DEPENDENCIES:
+    Required: NumPy and GDAL, which come with the standard QGIS installers.
+    Optional, but recommended: threadpoolctl, which makes kriging faster. The plugin also works without it. To install it on Windows, close QGIS, open the OSGeo4W Shell and run: python -m pip install threadpoolctl
+    CREDITS:
+    Ordinary kriging adapted from the Smart-Map plugin (Pereira et al., 2022), distributed under the GNU GPL version 3 or later. This plugin is released under the GNU GPL version 3. Developed as an undergraduate thesis in Agronomy at FAZU (Faculdades Associadas de Uberaba), Brazil, advised by Matheus Alves and co-advised by Janderson Ferreira Cardoso.
+
+repository=https://github.com/JoaoFrederico2/mapeadorcorretivos2
+tracker=https://github.com/JoaoFrederico2/mapeadorcorretivos2/issues
+homepage=https://github.com/JoaoFrederico2/mapeadorcorretivos2
+
+category=Raster
+tags=soil,soil fertility,precision agriculture,agriculture,interpolation,kriging,idw,liming,gypsum,variable rate,brazil
+icon=icon.png
+hasProcessingProvider=yes
+
+changelog=1.0.0 - First public release
+    - IDW and ordinary kriging interpolation with automatic parameter fitting
+    - Soil fertility classification according to Boletim 100
+    - Batch calculation of lime, gypsum and NPK rates
+
+experimental=True
+deprecated=False
+server=False
