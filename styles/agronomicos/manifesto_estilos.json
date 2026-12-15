@@ -1,0 +1,1972 @@
+{
+  "schema": 1,
+  "observacao": "Cores são convenção cartográfica; faixas, métodos e unidades vêm das fontes indicadas.",
+  "aplicacao_automatica": false,
+  "estilos": [
+    {
+      "id": "boletim100.ph_acidez_ph_em_cacl2",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "pH",
+      "variante": "Acidez - pH em CaCl2",
+      "unidade": "adimensional",
+      "metodo": "CaCl2 0,01 mol/L",
+      "profundidade": "camada arável",
+      "fonte": "Cap. 2.2, Tabela 1, p. impressa 62 (PDF 73)",
+      "qml": "boletim100/ph_acidez_ph_em_cacl2.qml",
+      "classes": [
+        {
+          "max": 4.3999999999999995,
+          "rotulo": "Muito alta",
+          "cor": "#a50026"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Alta",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 5.5,
+          "rotulo": "Média",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 6.0,
+          "rotulo": "Baixa",
+          "cor": "#a6d96a"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito baixa",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.v_saturação_por_bases",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "V%",
+      "variante": "Saturação por bases",
+      "unidade": "%",
+      "metodo": "cálculo V%",
+      "profundidade": "camada arável",
+      "fonte": "Cap. 2.2, Tabela 1, p. impressa 62 (PDF 73)",
+      "qml": "boletim100/v_saturação_por_bases.qml",
+      "classes": [
+        {
+          "max": 24.999999999999996,
+          "rotulo": "Muito baixa",
+          "cor": "#1a9850"
+        },
+        {
+          "max": 49.99999999999999,
+          "rotulo": "Baixa",
+          "cor": "#a6d96a"
+        },
+        {
+          "max": 69.99999999999999,
+          "rotulo": "Média",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "Alta",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito alta",
+          "cor": "#a50026"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_hortaliças_5_classes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Hortaliças - 5 classes",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 1, p. impressa 101 (PDF 112)",
+      "qml": "boletim100/p_resina_hortaliças_5_classes.qml",
+      "classes": [
+        {
+          "max": 9.999999999999998,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 24.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 60.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 120.0,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito alto",
+          "cor": "#762a83"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_anuais_5_classes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Anuais - 5 classes",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 1, p. impressa 101 (PDF 112)",
+      "qml": "boletim100/p_resina_anuais_5_classes.qml",
+      "classes": [
+        {
+          "max": 6.999999999999999,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 15.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 40.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 80.0,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito alto",
+          "cor": "#762a83"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_perenes_5_classes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Perenes - 5 classes",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 1, p. impressa 101 (PDF 112)",
+      "qml": "boletim100/p_resina_perenes_5_classes.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 15.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 40.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 60.0,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito alto",
+          "cor": "#762a83"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_florestais_5_classes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Florestais - 5 classes",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 1, p. impressa 101 (PDF 112)",
+      "qml": "boletim100/p_resina_florestais_5_classes.qml",
+      "classes": [
+        {
+          "max": 2.9999999999999996,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 8.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 16.0,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito alto",
+          "cor": "#762a83"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_hortaliças_simplificada",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Hortaliças - simplificada",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 2, p. impressa 102 (PDF 113)",
+      "qml": "boletim100/p_resina_hortaliças_simplificada.qml",
+      "classes": [
+        {
+          "max": 24.999999999999996,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 60.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_anuais_simplificada",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Anuais - simplificada",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 2, p. impressa 102 (PDF 113)",
+      "qml": "boletim100/p_resina_anuais_simplificada.qml",
+      "classes": [
+        {
+          "max": 15.999999999999998,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 40.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_perenes_simplificada",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Perenes - simplificada",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 2, p. impressa 102 (PDF 113)",
+      "qml": "boletim100/p_resina_perenes_simplificada.qml",
+      "classes": [
+        {
+          "max": 15.999999999999998,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 40.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.p_resina_florestais_simplificada",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "P",
+      "variante": "Resina - Florestais - simplificada",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "conforme cultura",
+      "fonte": "Cap. 2.4, Tabela 2, p. impressa 102 (PDF 113)",
+      "qml": "boletim100/p_resina_florestais_simplificada.qml",
+      "classes": [
+        {
+          "max": 5.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.k_k_trocável",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "K",
+      "variante": "K trocável",
+      "unidade": "mmolc/dm³",
+      "metodo": "resina de troca iônica",
+      "profundidade": "camada arável",
+      "fonte": "Cap. 2.5, Tabela 1, p. impressa 109 (PDF 120)",
+      "qml": "boletim100/k_k_trocável.qml",
+      "classes": [
+        {
+          "max": 1.5999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 3.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 6.0,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Muito alto",
+          "cor": "#762a83"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.mg_mg_trocável",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Mg",
+      "variante": "Mg trocável",
+      "unidade": "mmolc/dm³",
+      "metodo": "resina de troca iônica",
+      "profundidade": "0-20 cm",
+      "fonte": "Cap. 2.6, Tabela 1, p. impressa 117 (PDF 128); aplicar errata da unidade",
+      "qml": "boletim100/mg_mg_trocável.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 8.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.s_so4_enxofre_sulfato",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "S-SO4",
+      "variante": "Enxofre sulfato",
+      "unidade": "mg/dm³",
+      "metodo": "fosfato de cálcio",
+      "profundidade": "0-20 cm",
+      "fonte": "Cap. 2.6, Tabela 1, p. impressa 117 (PDF 128)",
+      "qml": "boletim100/s_so4_enxofre_sulfato.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 10.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.b_água_quente_anuais",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "B",
+      "variante": "água quente - Anuais",
+      "unidade": "mg/dm³",
+      "metodo": "água quente",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/b_água_quente_anuais.qml",
+      "classes": [
+        {
+          "max": 0.19999999999999998,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 0.6,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.cu_dtpa_tea_ph_8_5_anuais",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Cu",
+      "variante": "DTPA-TEA pH 8,5 - Anuais",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/cu_dtpa_tea_ph_8_5_anuais.qml",
+      "classes": [
+        {
+          "max": 0.29999999999999993,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 0.8,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.fe_dtpa_tea_ph_8_5_anuais",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Fe",
+      "variante": "DTPA-TEA pH 8,5 - Anuais",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/fe_dtpa_tea_ph_8_5_anuais.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.mn_dtpa_tea_ph_8_5_anuais",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Mn",
+      "variante": "DTPA-TEA pH 8,5 - Anuais",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/mn_dtpa_tea_ph_8_5_anuais.qml",
+      "classes": [
+        {
+          "max": 1.4999999999999998,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.zn_dtpa_tea_ph_8_5_anuais",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Zn",
+      "variante": "DTPA-TEA pH 8,5 - Anuais",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/zn_dtpa_tea_ph_8_5_anuais.qml",
+      "classes": [
+        {
+          "max": 0.5999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 1.2,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.b_água_quente_perenes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "B",
+      "variante": "água quente - Perenes",
+      "unidade": "mg/dm³",
+      "metodo": "água quente",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/b_água_quente_perenes.qml",
+      "classes": [
+        {
+          "max": 0.5999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 1.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.cu_dtpa_tea_ph_8_5_perenes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Cu",
+      "variante": "DTPA-TEA pH 8,5 - Perenes",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/cu_dtpa_tea_ph_8_5_perenes.qml",
+      "classes": [
+        {
+          "max": 1.9999999999999998,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.fe_dtpa_tea_ph_8_5_perenes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Fe",
+      "variante": "DTPA-TEA pH 8,5 - Perenes",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/fe_dtpa_tea_ph_8_5_perenes.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.mn_dtpa_tea_ph_8_5_perenes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Mn",
+      "variante": "DTPA-TEA pH 8,5 - Perenes",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/mn_dtpa_tea_ph_8_5_perenes.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 10.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100.zn_dtpa_tea_ph_8_5_perenes",
+      "boletim": "Boletim 100/IAC 2022",
+      "atributo": "Zn",
+      "variante": "DTPA-TEA pH 8,5 - Perenes",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA-TEA pH 8,5",
+      "profundidade": "solo tropical/subtropical",
+      "fonte": "Cap. 2.7, Tabela 1, p. impressa 123 (PDF 134)",
+      "qml": "boletim100/zn_dtpa_tea_ph_8_5_perenes.qml",
+      "classes": [
+        {
+          "max": 4.999999999999999,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 10.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_sequeiro_argila_15",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Sequeiro - argila <=15%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 3, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_sequeiro_argila_15.qml",
+      "classes": [
+        {
+          "max": 6.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 18.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 25.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_sequeiro_argila_16_35",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Sequeiro - argila 16-35%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 3, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_sequeiro_argila_16_35.qml",
+      "classes": [
+        {
+          "max": 5.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 10.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 15.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 20.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_sequeiro_argila_36_60",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Sequeiro - argila 36-60%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 3, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_sequeiro_argila_36_60.qml",
+      "classes": [
+        {
+          "max": 3.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 8.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_sequeiro_argila_60",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Sequeiro - argila >60%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 3, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_sequeiro_argila_60.qml",
+      "classes": [
+        {
+          "max": 2.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 3.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 4.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 6.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_irrigado_argila_15",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Irrigado - argila <=15%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 4, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_irrigado_argila_15.qml",
+      "classes": [
+        {
+          "max": 12.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 18.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 25.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 40.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_irrigado_argila_16_35",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Irrigado - argila 16-35%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 4, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_irrigado_argila_16_35.qml",
+      "classes": [
+        {
+          "max": 10.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 15.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 20.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 35.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_irrigado_argila_36_60",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Irrigado - argila 36-60%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 4, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_irrigado_argila_36_60.qml",
+      "classes": [
+        {
+          "max": 5.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 8.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 18.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_mehlich_1_irrigado_argila_60",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Mehlich-1 - Irrigado - argila >60%",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "0-20 cm, culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 4, p. impressa 154 (PDF 156)",
+      "qml": "boletim_cerrado/p_mehlich_1_irrigado_argila_60.qml",
+      "classes": [
+        {
+          "max": 3.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 4.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 6.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 9.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_resina_sequeiro",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Resina - Sequeiro",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 5, p. impressa 155 (PDF 157)",
+      "qml": "boletim_cerrado/p_resina_sequeiro.qml",
+      "classes": [
+        {
+          "max": 5.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 8.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 14.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 20.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.p_resina_irrigado",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "P",
+      "variante": "Resina - Irrigado",
+      "unidade": "mg/dm³",
+      "metodo": "resina trocadora de íons",
+      "profundidade": "culturas anuais",
+      "fonte": "Adubação com fósforo, Tabela 5, p. impressa 155 (PDF 157)",
+      "qml": "boletim_cerrado/p_resina_irrigado.qml",
+      "classes": [
+        {
+          "max": 8.0,
+          "rotulo": "Muito baixo",
+          "cor": "#a50026"
+        },
+        {
+          "max": 14.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 20.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 35.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.k_ctc_ph_7_menor_4_0_cmolc_dm³",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "K",
+      "variante": "CTC pH 7 < 4,0 cmolc/dm³",
+      "unidade": "mg/kg",
+      "metodo": "K disponível; condicionada à CTC potencial",
+      "profundidade": "culturas anuais",
+      "fonte": "Adubação potássica, Tabela 5, p. impressa 181 (PDF 183)",
+      "qml": "boletim_cerrado/k_ctc_ph_7_menor_4_0_cmolc_dm³.qml",
+      "classes": [
+        {
+          "max": 15.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 30.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 40.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.k_ctc_ph_7_maior_igual_4_0_cmolc_dm³",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "K",
+      "variante": "CTC pH 7 >= 4,0 cmolc/dm³",
+      "unidade": "mg/kg",
+      "metodo": "K disponível; condicionada à CTC potencial",
+      "profundidade": "culturas anuais",
+      "fonte": "Adubação potássica, Tabela 5, p. impressa 181 (PDF 183)",
+      "qml": "boletim_cerrado/k_ctc_ph_7_maior_igual_4_0_cmolc_dm³.qml",
+      "classes": [
+        {
+          "max": 25.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 50.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 80.0,
+          "rotulo": "Adequado",
+          "cor": "#66bd63"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.b_água_quente",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "B",
+      "variante": "água quente",
+      "unidade": "mg/dm³",
+      "metodo": "água quente",
+      "profundidade": "solos de Cerrado",
+      "fonte": "Micronutrientes, Tabela 7, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/b_água_quente.qml",
+      "classes": [
+        {
+          "max": 0.2,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 0.5,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.cu_mehlich_1",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Cu",
+      "variante": "Mehlich-1",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "solos de Cerrado",
+      "fonte": "Micronutrientes, Tabela 7, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/cu_mehlich_1.qml",
+      "classes": [
+        {
+          "max": 0.4,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 0.8,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.mn_mehlich_1",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Mn",
+      "variante": "Mehlich-1",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "solos de Cerrado",
+      "fonte": "Micronutrientes, Tabela 7, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/mn_mehlich_1.qml",
+      "classes": [
+        {
+          "max": 1.9,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.zn_mehlich_1",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Zn",
+      "variante": "Mehlich-1",
+      "unidade": "mg/dm³",
+      "metodo": "Mehlich-1",
+      "profundidade": "solos de Cerrado",
+      "fonte": "Micronutrientes, Tabela 7, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/zn_mehlich_1.qml",
+      "classes": [
+        {
+          "max": 1.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 1.6,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.cu_dtpa",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Cu",
+      "variante": "DTPA",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA",
+      "profundidade": "solos de Cerrado; tabela paulista adotada pela obra",
+      "fonte": "Micronutrientes, Tabela 8, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/cu_dtpa.qml",
+      "classes": [
+        {
+          "max": 0.2,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 0.8,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.fe_dtpa",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Fe",
+      "variante": "DTPA",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA",
+      "profundidade": "solos de Cerrado; tabela paulista adotada pela obra",
+      "fonte": "Micronutrientes, Tabela 8, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/fe_dtpa.qml",
+      "classes": [
+        {
+          "max": 4.0,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 12.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.mn_dtpa",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Mn",
+      "variante": "DTPA",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA",
+      "profundidade": "solos de Cerrado; tabela paulista adotada pela obra",
+      "fonte": "Micronutrientes, Tabela 8, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/mn_dtpa.qml",
+      "classes": [
+        {
+          "max": 1.2,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 5.0,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim_cerrado.zn_dtpa",
+      "boletim": "Boletim Cerrado/Embrapa 2004",
+      "atributo": "Zn",
+      "variante": "DTPA",
+      "unidade": "mg/dm³",
+      "metodo": "DTPA",
+      "profundidade": "solos de Cerrado; tabela paulista adotada pela obra",
+      "fonte": "Micronutrientes, Tabela 8, p. impressa 191 (PDF 193)",
+      "qml": "boletim_cerrado/zn_dtpa.qml",
+      "classes": [
+        {
+          "max": 0.5,
+          "rotulo": "Baixo",
+          "cor": "#f46d43"
+        },
+        {
+          "max": 1.2,
+          "rotulo": "Médio",
+          "cor": "#fee08b"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "Alto",
+          "cor": "#1a9850"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/milho.n_milho_milho_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "N_milho",
+      "variante": "Milho - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "milho para grãos ou silagem; produtividade esperada e classe de resposta ao N",
+      "fonte": "Cap. Milho, Tabela 2, p. impressa 203 (PDF 214)",
+      "qml": "boletim100/culturas/milho/n_milho_milho_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 75.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 105.0,
+          "rotulo": "≈ 90 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 150.0,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 180.0,
+          "rotulo": "≈ 160 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 210.0,
+          "rotulo": "≈ 200 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 220 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/milho.p2o5_milho_milho_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "P2O5_milho",
+      "variante": "Milho - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "milho para grãos; P-resina e produtividade esperada",
+      "fonte": "Cap. Milho, Tabela 1, p. impressa 202 (PDF 213)",
+      "qml": "boletim100/culturas/milho/p2o5_milho_milho_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 35.0,
+          "rotulo": "≈ 30 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 50.0,
+          "rotulo": "≈ 40 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 65.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 75.0,
+          "rotulo": "≈ 70 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 85.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 95.0,
+          "rotulo": "≈ 90 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 105.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 115.0,
+          "rotulo": "≈ 110 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/milho.k2o_milho_milho_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "K2O_milho",
+      "variante": "Milho - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "milho para grãos; K trocável e produtividade esperada",
+      "fonte": "Cap. Milho, Tabela 1, p. impressa 202 (PDF 213)",
+      "qml": "boletim100/culturas/milho/k2o_milho_milho_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 35.0,
+          "rotulo": "≈ 30 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 45.0,
+          "rotulo": "≈ 40 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 55.0,
+          "rotulo": "≈ 50 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 65.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 80.0,
+          "rotulo": "≈ 70 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 95.0,
+          "rotulo": "≈ 90 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 105.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 115.0,
+          "rotulo": "≈ 110 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/soja.n_soja_soja_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "N_soja",
+      "variante": "Soja - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "soja inoculada; a FBN normalmente supre a demanda; verificar as exceções da nota",
+      "fonte": "Cap. Soja, adubação mineral de semeadura, p. impressa 211 (PDF 222)",
+      "qml": "boletim100/culturas/soja/n_soja_soja_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 0 kg/ha",
+          "cor": "#440154"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/soja.p2o5_soja_soja_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "P2O5_soja",
+      "variante": "Soja - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "soja; P-resina e produtividade esperada",
+      "fonte": "Cap. Soja, adubação mineral de semeadura, p. impressa 211 (PDF 222)",
+      "qml": "boletim100/culturas/soja/p2o5_soja_soja_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 35.0,
+          "rotulo": "≈ 30 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 50.0,
+          "rotulo": "≈ 40 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 70.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#1f9e89"
+        },
+        {
+          "max": 110.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#6ece58"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 150.0,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 160 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/soja.k2o_soja_soja_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "K2O_soja",
+      "variante": "Soja - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "soja; K trocável e produtividade esperada",
+      "fonte": "Cap. Soja, adubação mineral de semeadura, p. impressa 211 (PDF 222)",
+      "qml": "boletim100/culturas/soja/k2o_soja_soja_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 50.0,
+          "rotulo": "≈ 40 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 70.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 110.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 150.0,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 160 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/cana_de_açúcar.n_cana_min_cana_de_açúcar_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "N_cana_min",
+      "variante": "Cana-de-Açúcar - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "cana-planta, primeiro corte; limite inferior do total plantio + cobertura",
+      "fonte": "Cap. Cana-de-açúcar, Tabela 3 e nota 1, p. impressa 183 (PDF 194)",
+      "qml": "boletim100/culturas/cana_de_açúcar/n_cana_min_cana_de_açúcar_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#440154"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/cana_de_açúcar.n_cana_max_cana_de_açúcar_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "N_cana_max",
+      "variante": "Cana-de-Açúcar - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "cana-planta, primeiro corte; limite superior do total plantio + cobertura",
+      "fonte": "Cap. Cana-de-açúcar, Tabela 3 e nota 1, p. impressa 183 (PDF 194)",
+      "qml": "boletim100/culturas/cana_de_açúcar/n_cana_max_cana_de_açúcar_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 90 kg/ha",
+          "cor": "#440154"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/cana_de_açúcar.p2o5_cana_cana_de_açúcar_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "P2O5_cana",
+      "variante": "Cana-de-Açúcar - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "cana-planta, primeiro corte; P-resina e produtividade esperada de colmos",
+      "fonte": "Cap. Cana-de-açúcar, Tabela 3, p. impressa 183 (PDF 194-195)",
+      "qml": "boletim100/culturas/cana_de_açúcar/p2o5_cana_cana_de_açúcar_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 50.0,
+          "rotulo": "≈ 40 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 70.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 110.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 150.0,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 170.0,
+          "rotulo": "≈ 160 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 190.0,
+          "rotulo": "≈ 180 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 200 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/cana_de_açúcar.k2o_cana_cana_de_açúcar_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "K2O_cana",
+      "variante": "Cana-de-Açúcar - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "cana-planta, primeiro corte; K trocável e produtividade esperada de colmos",
+      "fonte": "Cap. Cana-de-açúcar, Tabela 3, p. impressa 183 (PDF 194-195)",
+      "qml": "boletim100/culturas/cana_de_açúcar/k2o_cana_cana_de_açúcar_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 70.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 110.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 150.0,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 170.0,
+          "rotulo": "≈ 160 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 190.0,
+          "rotulo": "≈ 180 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 210.0,
+          "rotulo": "≈ 200 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 220 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/café.p2o5_cafe_café_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "P2O5_cafe",
+      "variante": "Café - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "cafeeiro em produção; P-resina, produtividade de café beneficiado e nota 2",
+      "fonte": "Cap. Café, Tabela 5 e notas, p. impressa 170 (PDF 181)",
+      "qml": "boletim100/culturas/café/p2o5_cafe_café_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 10.0,
+          "rotulo": "≈ 0 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 30.0,
+          "rotulo": "≈ 20 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 50.0,
+          "rotulo": "≈ 40 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 70.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#1f9e89"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#6ece58"
+        },
+        {
+          "max": 110.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    },
+    {
+      "id": "boletim100/culturas/café.k2o_cafe_café_doses_recomendadas",
+      "boletim": "Boletim 100/IAC 2022 - Recomendações por cultura",
+      "atributo": "K2O_cafe",
+      "variante": "Café - doses recomendadas",
+      "unidade": "kg/ha",
+      "metodo": "dose de nutriente da tabela da cultura; classes visuais por ponto médio",
+      "profundidade": "cafeeiro em produção; K trocável, produtividade de café beneficiado e nota 2",
+      "fonte": "Cap. Café, Tabela 5 e notas, p. impressa 170 (PDF 181)",
+      "qml": "boletim100/culturas/café/k2o_cafe_café_doses_recomendadas.qml",
+      "classes": [
+        {
+          "max": 30.0,
+          "rotulo": "≈ 0 kg/ha",
+          "cor": "#440154"
+        },
+        {
+          "max": 70.0,
+          "rotulo": "≈ 60 kg/ha",
+          "cor": "#482878"
+        },
+        {
+          "max": 90.0,
+          "rotulo": "≈ 80 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 110.0,
+          "rotulo": "≈ 100 kg/ha",
+          "cor": "#3e4a89"
+        },
+        {
+          "max": 130.0,
+          "rotulo": "≈ 120 kg/ha",
+          "cor": "#31688e"
+        },
+        {
+          "max": 150.0,
+          "rotulo": "≈ 140 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 170.0,
+          "rotulo": "≈ 160 kg/ha",
+          "cor": "#26828e"
+        },
+        {
+          "max": 190.0,
+          "rotulo": "≈ 180 kg/ha",
+          "cor": "#1f9e89"
+        },
+        {
+          "max": 210.0,
+          "rotulo": "≈ 200 kg/ha",
+          "cor": "#35b779"
+        },
+        {
+          "max": 230.0,
+          "rotulo": "≈ 220 kg/ha",
+          "cor": "#6ece58"
+        },
+        {
+          "max": 260.0,
+          "rotulo": "≈ 240 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 290.0,
+          "rotulo": "≈ 280 kg/ha",
+          "cor": "#90d743"
+        },
+        {
+          "max": 310.0,
+          "rotulo": "≈ 300 kg/ha",
+          "cor": "#b5de2b"
+        },
+        {
+          "max": 340.0,
+          "rotulo": "≈ 320 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 380.0,
+          "rotulo": "≈ 360 kg/ha",
+          "cor": "#d8e219"
+        },
+        {
+          "max": 425.0,
+          "rotulo": "≈ 400 kg/ha",
+          "cor": "#fde725"
+        },
+        {
+          "max": 1e+20,
+          "rotulo": "≈ 450 kg/ha",
+          "cor": "#fff3a1"
+        }
+      ]
+    }
+  ]
+}
