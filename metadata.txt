@@ -7,7 +7,7 @@ name=Mapeador de Corretivos
 qgisMinimumVersion=3.40
 qgisMaximumVersion=3.99
 description=Soil fertility maps from soil analysis: IDW and kriging interpolation, classification by Brazilian guidelines, and lime, gypsum and NPK rates.
-version=1.0.0
+version=1.0.1
 author=João Frederico Martineli Dalmaso
 email=jfreddalmaso@gmail.com
 
@@ -38,7 +38,8 @@ tags=soil,soil fertility,precision agriculture,agriculture,interpolation,kriging
 icon=icon.png
 hasProcessingProvider=yes
 
-changelog=1.0.0 - First public release
+changelog=1.0.1 - Ignored errors are now written to the QGIS log instead of being silently skipped
+    1.0.0 - First public release
     - IDW and ordinary kriging interpolation with automatic parameter fitting
     - Soil fertility classification according to Boletim 100
     - Batch calculation of lime, gypsum and NPK rates
