@@ -67,7 +67,8 @@ class KrigingAlgorithm(QgsProcessingAlgorithm):
                 continue
             try:
                 pt = geom.asPoint()
-            except Exception:
+            except Exception as erro:
+                feedback.pushInfo(f"Ponto ignorado (geometria inválida): {erro}")
                 continue
 
             x, y = pt.x(), pt.y()

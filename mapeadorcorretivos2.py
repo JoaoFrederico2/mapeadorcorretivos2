@@ -5,7 +5,7 @@ from qgis.PyQt.QtWidgets import QAction
 from .resources import *
 from .mapeadorcorretivos2_dialog import mapeadorcorretivos2Dialog
 from .interpolation_provider import InterpolationProvider
-from qgis.core import QgsApplication
+from qgis.core import Qgis, QgsApplication, QgsMessageLog
 import os.path
 
 class mapeadorcorretivos2:
@@ -59,8 +59,8 @@ class mapeadorcorretivos2:
         if dlg is not None and hasattr(dlg, 'desligar_atualizacao'):
             try:
                 dlg.desligar_atualizacao()
-            except Exception:
-                pass
+            except Exception as erro:
+                QgsMessageLog.logMessage(f"Falha ao desligar a atualização das listas: {erro}", "MapeadorCorretivos", Qgis.Info)
         for action in self.actions:
             self.iface.removePluginMenu(self.tr(u'&mapeadorcorretivos2'), action)
             self.iface.removeToolBarIcon(action)

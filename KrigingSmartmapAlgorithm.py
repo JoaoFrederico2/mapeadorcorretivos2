@@ -74,6 +74,7 @@ class KrigingSmartmapAlgorithm(QgsProcessingAlgorithm):
         output_path = self.parameterAsOutputLayer(parameters, self.OUTPUT, context)
 
         points = []
+        ignorados = 0
         for feat in source.getFeatures():
             geom = feat.geometry()
             if geom and geom.isMultipart() is False:
@@ -81,8 +82,12 @@ class KrigingSmartmapAlgorithm(QgsProcessingAlgorithm):
                 try:
                     z = float(str(feat[z_field]).replace(",", "."))
                     points.append((pt.x(), pt.y(), z))
-                except:
+                except Exception:
+                    ignorados += 1
                     continue
+
+        if ignorados:
+            feedback.pushInfo(f"{ignorados} ponto(s) sem valor numérico válido ignorado(s).")
 
         if len(points) < 3:
             raise QgsProcessingException("Pontos insuficientes para interpolação.")

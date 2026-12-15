@@ -284,15 +284,15 @@ def desenhar_mapa(layout, classes, area, satelite, boletim, rotulo_classes, mapa
     # conteúdo" ligado a legenda mudaria de largura ao exportar e sairia do
     # alinhamento com a escala. Por isso a caixa recebe o MAIOR dos dois
     # tamanhos e fica fixa (o conteúdo sempre cabe).
-    from qgis.core import QgsLayoutUtils
+    from qgis.core import Qgis, QgsLayoutUtils, QgsMessageLog
     leg_w, leg_h = 0.0, 0.0
     for dpi in (88, 300):
         try:
             ctx = QgsLayoutUtils.createRenderContextForLayout(layout, None, dpi)
             tam = QgsLegendRenderer(leg.model(), leg.legendSettings()).minimumSize(ctx)
             leg_w, leg_h = max(leg_w, tam.width()), max(leg_h, tam.height())
-        except Exception:
-            pass
+        except Exception as erro:
+            QgsMessageLog.logMessage(f"Legenda do PDF com tamanho padrão: {erro}", "MapeadorCorretivos", Qgis.Info)
     if leg_w <= 0 or leg_h <= 0:
         leg_w, leg_h = 70.0, 45.0
     leg_w = max(leg_w, 45.0)  # largura mínima para a escala caber

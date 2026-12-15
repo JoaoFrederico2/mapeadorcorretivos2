@@ -668,8 +668,9 @@ def montar_layout_validacao(meta_a, cls_a, meta_b, cls_b, area=None, pontos=None
                             f"automático (3 × {_n(dmax, ',.0f')} m, a maior distância do semivariograma). A semivariância "
                             "não estabilizou dentro da área, e o GD calculado deve ser lido com cautela, como no modelo "
                             "linear.")
-            except Exception:
-                pass
+            except Exception as erro:
+                from qgis.core import Qgis, QgsMessageLog
+                QgsMessageLog.logMessage(f"Alcance do semivariograma não verificado: {erro}", "MapeadorCorretivos", Qgis.Info)
         gd = krig['GD']
         if gd is None:
             h2 = (f"{enunciado_h2}. O melhor ajuste do semivariograma foi o modelo linear, sem patamar: a semivariância "

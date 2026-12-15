@@ -294,6 +294,7 @@ class mapeadorcorretivos2Dialog(QtWidgets.QDialog, FORM_CLASS):
             return
 
         dados = []
+        ignorados = 0
         for f in pontos_layer.getFeatures():
             geom = f.geometry()
             raw_val = f[campo]
@@ -303,8 +304,12 @@ class mapeadorcorretivos2Dialog(QtWidgets.QDialog, FORM_CLASS):
                 val = float(raw_val)
                 pt = geom.asPoint()
                 dados.append((pt.x(), pt.y(), val))
-            except:
+            except Exception:
+                ignorados += 1
                 continue
+
+        if ignorados:
+            QgsMessageLog.logMessage(f"{ignorados} ponto(s) sem valor numérico válido em '{campo}' ignorado(s) na interpolação.", "MapeadorCorretivos", Qgis.Warning)
 
         if not dados:
             QgsMessageLog.logMessage("Nenhum valor válido encontrado para interpolação.", "MapeadorCorretivos", Qgis.Critical)
@@ -2432,8 +2437,8 @@ class mapeadorcorretivos2Dialog(QtWidgets.QDialog, FORM_CLASS):
             try:
                 camada.nameChanged.connect(self._agendar_atualizacao)
                 self._conexoes_atualizar.append((camada.nameChanged, self._agendar_atualizacao))
-            except Exception:
-                pass
+            except Exception as erro:
+                QgsMessageLog.logMessage(f"Aviso de renomeação não conectado: {erro}", "MapeadorCorretivos", Qgis.Info)
 
     def _agendar_atualizacao(self, *args):
         try:
@@ -2441,16 +2446,16 @@ class mapeadorcorretivos2Dialog(QtWidgets.QDialog, FORM_CLASS):
             if sip.isdeleted(self):
                 return
             self._timer_atualizar.start()
-        except Exception:
-            pass
+        except Exception as erro:
+            QgsMessageLog.logMessage(f"Atualização automática das listas não agendada: {erro}", "MapeadorCorretivos", Qgis.Info)
 
     def desligar_atualizacao(self):
         """Desconecta os avisos do projeto (chamado ao descarregar o plugin)."""
         for sinal, slot in getattr(self, '_conexoes_atualizar', []):
             try:
                 sinal.disconnect(slot)
-            except Exception:
-                pass
+            except Exception as erro:
+                QgsMessageLog.logMessage(f"Aviso do projeto já estava desconectado: {erro}", "MapeadorCorretivos", Qgis.Info)
         self._conexoes_atualizar = []
         timer = getattr(self, '_timer_atualizar', None)
         if timer is not None:
@@ -4037,7 +4042,8 @@ class mapeadorcorretivos2Dialog(QtWidgets.QDialog, FORM_CLASS):
                 g = QgsGeometry(f.geometry())
                 try:
                     g.transform(xform)
-                except Exception:
+                except Exception as erro:
+                    QgsMessageLog.logMessage(f"Ponto do subsolo ignorado (falha na reprojeção): {erro}", "MapeadorCorretivos", Qgis.Warning)
                     continue
                 f.setGeometry(g)
                 idx.addFeature(f)
